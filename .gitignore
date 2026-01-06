@@ -1,0 +1,23 @@
+# Power BI files
+*.pbix
+*.pbit
+
+# SQL Server files
+*.bak
+*.mdf
+*.ldf
+
+# Database backup files
+*.sql.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Credentials and sensitive data
+credentials.txt
+connection_strings.txt
